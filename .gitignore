@@ -3,6 +3,9 @@
 .AppleDouble
 .LSOverride
 
+# user files
+user_*
+
 # Directory metadata
 .directory
 

@@ -32,6 +32,6 @@
     "--query-driver=**",
     "--compile-commands-dir=c:\\Users\\smich\\workspace\\DashControl\\build"
   ],
-  "idf.flashType": "JTAG",
+  "idf.flashType": "UART",
   "idf.port": "COM3"
 }
